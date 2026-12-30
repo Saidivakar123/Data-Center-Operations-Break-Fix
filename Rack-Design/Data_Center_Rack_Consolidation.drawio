@@ -1,0 +1,118 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="JJkVlhywOjIr1KbJbTnE">
+    <mxGraphModel dx="1750" dy="1231" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="UHFppMKxpKYljGEavbir-1" parent="1" style="strokeColor=#666666;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;outlineConnect=0;shadow=0;dashed=0;shape=mxgraph.rackGeneral.rackCabinet3;rackUnitSize=14.8;fillColor2=#f4f4f4;container=1;collapsible=0;childLayout=rack;allowGaps=1;marginLeft=9;marginRight=9;marginTop=21;marginBottom=22;textColor=#666666;numDisp=off;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="600" width="180" x="90" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-25" parent="UHFppMKxpKYljGEavbir-1" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.general.cat5e_rack_mount_patch_panel_24_ports;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="14.8" width="162" x="9" y="65.4" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-21" parent="UHFppMKxpKYljGEavbir-1" style="shape=mxgraph.rack.cisco.cisco_nexus_3016_switch;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="14.8" width="162" x="9" y="154.20000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-14" parent="UHFppMKxpKYljGEavbir-1" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.dell.poweredge_r740;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="29.6" width="162" x="9" y="346.6" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-13" parent="UHFppMKxpKYljGEavbir-1" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.dell.poweredge_r740;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="29.6" width="162" x="9" y="405.8" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-31" parent="UHFppMKxpKYljGEavbir-1" style="shape=mxgraph.rack.apc.apc_smart_ups_750_va_1u;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="14.8" width="162" x="9" y="524.2" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-29" parent="UHFppMKxpKYljGEavbir-1" style="shape=mxgraph.rack.apc.apc_smart_ups_750_va_1u;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="14.8" width="162" x="9" y="553.8000000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-2" parent="1" style="strokeColor=#666666;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;outlineConnect=0;shadow=0;dashed=0;shape=mxgraph.rackGeneral.rackCabinet3;rackUnitSize=14.8;fillColor2=#f4f4f4;container=1;collapsible=0;childLayout=rack;allowGaps=1;marginLeft=9;marginRight=9;marginTop=21;marginBottom=22;textColor=#666666;numDisp=off;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="600" width="180" x="320" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-26" parent="UHFppMKxpKYljGEavbir-2" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.general.cat5e_rack_mount_patch_panel_24_ports;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="14.8" width="162" x="9" y="50.6" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-22" parent="UHFppMKxpKYljGEavbir-2" style="shape=mxgraph.rack.cisco.cisco_nexus_3016_switch;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="14.8" width="162" x="9" y="154.20000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-16" parent="UHFppMKxpKYljGEavbir-2" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.dell.poweredge_r740;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="29.6" width="162" x="9" y="346.6" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-15" parent="UHFppMKxpKYljGEavbir-2" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.dell.poweredge_r740;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="29.6" width="162" x="9" y="405.8" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-32" parent="UHFppMKxpKYljGEavbir-2" style="shape=mxgraph.rack.apc.apc_smart_ups_750_va_1u;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="14.8" width="162" x="9" y="509.40000000000003" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-30" parent="UHFppMKxpKYljGEavbir-2" style="shape=mxgraph.rack.apc.apc_smart_ups_750_va_1u;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="14.8" width="162" x="9" y="539" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-3" parent="1" style="strokeColor=#666666;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;outlineConnect=0;shadow=0;dashed=0;shape=mxgraph.rackGeneral.rackCabinet3;rackUnitSize=14.8;fillColor2=#f4f4f4;container=1;collapsible=0;childLayout=rack;allowGaps=1;marginLeft=9;marginRight=9;marginTop=21;marginBottom=22;textColor=#666666;numDisp=off;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="600" width="180" x="570" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-27" parent="UHFppMKxpKYljGEavbir-3" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.general.cat5e_rack_mount_patch_panel_24_ports;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="14.8" width="162" x="9" y="35.8" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-28" parent="UHFppMKxpKYljGEavbir-3" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.general.cat5e_rack_mount_patch_panel_24_ports;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="14.8" width="162" x="9" y="65.4" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-24" parent="UHFppMKxpKYljGEavbir-3" style="shape=mxgraph.rack.cisco.cisco_nexus_3016_switch;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="14.8" width="162" x="9" y="154.20000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-23" parent="UHFppMKxpKYljGEavbir-3" style="shape=mxgraph.rack.cisco.cisco_nexus_3016_switch;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="14.8" width="162" x="9" y="228.20000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-20" parent="UHFppMKxpKYljGEavbir-3" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.dell.poweredge_r740;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="29.6" width="162" x="9" y="302.2" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-18" parent="UHFppMKxpKYljGEavbir-3" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.dell.poweredge_r740;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="29.6" width="162" x="9" y="346.6" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-17" parent="UHFppMKxpKYljGEavbir-3" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.dell.poweredge_r740;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="29.6" width="162" x="9" y="405.8" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-19" parent="UHFppMKxpKYljGEavbir-3" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.dell.poweredge_r740;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="29.6" width="162" x="9" y="435.40000000000003" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-34" parent="UHFppMKxpKYljGEavbir-3" style="shape=mxgraph.rack.apc.apc_smart_ups_750_va_1u;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="14.8" width="162" x="9" y="509.40000000000003" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-33" parent="UHFppMKxpKYljGEavbir-3" style="shape=mxgraph.rack.apc.apc_smart_ups_750_va_1u;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="14.8" width="162" x="9" y="539" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Existing" vertex="1">
+          <mxGeometry height="30" width="60" x="135" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="RACK A" vertex="1">
+          <mxGeometry height="30" width="90" x="120" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="RACK B" vertex="1">
+          <mxGeometry height="30" width="80" x="370" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="RACK C" vertex="1">
+          <mxGeometry height="30" width="80" x="620" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Existing" vertex="1">
+          <mxGeometry height="30" width="60" x="377" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Consolidated" vertex="1">
+          <mxGeometry height="30" width="60" x="630" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;div&gt;2 × Dell R740&lt;/div&gt;&lt;div&gt;SRV-01, SRV-02&lt;/div&gt;&lt;div&gt;1 × Nexus 3016 (SW-01)&lt;/div&gt;&lt;div&gt;1 × Patch Panel (PP-01)&lt;/div&gt;&lt;div&gt;2 × APC PDU&lt;/div&gt;&lt;div&gt;Utilization: 8U / 42U&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="210" x="40" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;div&gt;2 × Dell R740&lt;/div&gt;&lt;div&gt;SRV-03, SRV-04&lt;/div&gt;&lt;div&gt;1 × Nexus 3016 (SW-02)&lt;/div&gt;&lt;div&gt;1 × Patch Panel (PP-02)&lt;/div&gt;&lt;div&gt;2 × APC PDU&lt;/div&gt;&lt;div&gt;Utilization: 8U / 42U&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="210" x="290" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;div&gt;4 × Dell R740&lt;/div&gt;&lt;div&gt;SRV-01 to SRV-04&lt;/div&gt;&lt;div&gt;2 × Nexus 3016&lt;/div&gt;&lt;div&gt;2 × Patch Panel&lt;/div&gt;&lt;div&gt;2 × APC PDU&lt;/div&gt;&lt;div&gt;Utilization: 14U / 42U&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="210" x="555" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;div&gt;Before Migration: 2 × 42U Racks&lt;/div&gt;&lt;div&gt;After Migration: 1 × 42U Rack&lt;/div&gt;&lt;div&gt;Planned Rack Footprint Reduction: 50%&lt;/div&gt;&lt;div&gt;Remaining Rack Capacity: 28U&lt;/div&gt;&lt;div&gt;Environment: Simulated Data Center Lab&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="250" x="285" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="UHFppMKxpKYljGEavbir-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Consolidation siummary" vertex="1">
+          <mxGeometry height="30" width="140" x="340" y="885" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
